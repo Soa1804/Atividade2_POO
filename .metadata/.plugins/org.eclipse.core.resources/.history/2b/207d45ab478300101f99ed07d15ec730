@@ -1,0 +1,17 @@
+class Contact {
+	public static void main(String[] args) {
+		int x = 0;
+		Contact[] contacts = new Contact[10];
+		while (x < 10) {
+		    contacts[x] = new Contact();
+		    System.out.println(contacts[x]);
+		    x = x + 1;
+		}
+		Contact contactRef;
+		while (x < 10) {
+		    contactRef = new Contact();
+		    x = x + 1;
+		    System.out.println(contactRef);
+		}
+	}
+}

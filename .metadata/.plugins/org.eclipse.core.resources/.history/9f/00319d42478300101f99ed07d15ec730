@@ -1,0 +1,11 @@
+class Contact {
+	public static void main(String[] args) {
+		Contact[] contacts = new Contact[10];
+		while (x < 10) {
+		    contacts[x] = new Contact();  // Cria e armazena cada contato no array
+		    x = x + 1;
+		}
+		// usa o array contacts para atualizar a lista
+
+	}
+}
